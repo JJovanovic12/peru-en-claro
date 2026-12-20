@@ -1,0 +1,100 @@
+1742|shield|Militares en los exteriores de los penales|¿Quién puede vigilar los accesos a una cárcel?
+Cuando se declara en emergencia un penal, las Fuerzas Armadas pueden reforzar temporalmente la seguridad exterior en coordinación con el Instituto Nacional Penitenciario (INPE).
+Si hay riesgo de que entren objetos prohibidos desde la calle, una patrulla militar podría reforzar la vigilancia del perímetro y de los accesos autorizados.
+La intervención es excepcional. Su alcance depende de la declaratoria y de la autorización. La vigilancia exterior no supone asumir la administración del penal.
+Familias que visitan penales, vecinos y personal de seguridad.|Arts. 4 y 5|FFAA militares ejército cárcel prisión presos
+1743|scale|Legítima defensa|¿Qué pasa si alguien se defiende de un asalto?
+Ante una agresión real, actual e ilegítima, se presume que la persona usó un medio racional para defenderse. Si la Fiscalía cuestiona ese punto, le corresponde demostrar lo contrario.
+Una comerciante empuja a quien la está agrediendo y el atacante se lesiona. Al evaluar la reacción se debe considerar el peligro que ella percibía en ese momento y los medios que tenía a su alcance.
+Deben cumplirse todos los requisitos de la legítima defensa. La presunción puede desvirtuarse y el juez debe fundamentarlo especialmente. Perseguir a alguien para vengarse tras el ataque es una situación distinta.
+Personas que se defienden o protegen a terceros, fiscales y jueces.|Art. 3 y disposición modificatoria única, arts. 20.3 del Código Penal y 334 del Código Procesal Penal|asalto robo defensa propia delincuencia
+1744|wallet|Extorsión y billeteras digitales|¿Qué riesgo hay al prestar una cuenta para recibir dinero?
+Quien facilita una cuenta bancaria o billetera para cobrar una extorsión puede recibir la misma pena prevista para la extorsión básica si conoce el fin delictivo o debía presumirlo. El decreto también modifica reglas sobre armas, delitos informáticos y localización de dispositivos.
+A Luis le ofrecen una comisión por recibir en su Yape cobros a transportistas. Los mensajes revelan que son pagos exigidos bajo amenaza. Prestar la cuenta en esas condiciones puede comprometerlo penalmente.
+Se debe acreditar el destino del dinero y el conocimiento o las circunstancias por las que debía presumirse el fin delictivo. Una transferencia equivocada, por sí sola, no demuestra participación.
+Usuarios de cuentas y billeteras, comerciantes y víctimas de extorsión.|Art. 3, que modifica el art. 200.3 del Código Penal. Véanse también los arts. 4 a 8|Yape Plin banco cobro cupos celular geolocalización sicariato arma
+1745|building|Obras de infraestructura penitenciaria|¿Quién se encarga de construir o ampliar un penal?
+El Ministerio de Defensa asume la planificación, evaluación, ejecución y supervisión de inversiones en establecimientos penitenciarios y de medio libre. La norma organiza el traspaso de funciones desde Justicia.
+Si se proyecta un nuevo pabellón, el sector Defensa se encargará de la inversión una vez transferida la función. El sector Justicia seguirá a cargo del tratamiento y la custodia de las personas internas.
+Durante la transferencia, cada entidad conserva las obligaciones que le correspondan y las obras deben continuar. La norma por sí sola no entrega nuevas plazas carcelarias.
+Equipos de obra, contratistas, autoridades penitenciarias e internos.|Art. 3, nuevo art. 3-A del D. Leg. 1229, y disposición transitoria única|obras públicas construcción ingeniería cárceles infraestructura proyectos inversión
+1746|file|Registro de organizaciones criminales|¿Cuándo puede registrarse a una organización?
+Se crea el RENOCTE, un registro administrativo secreto de organizaciones criminales con prácticas terroristas. Se incorpora una figura penal agravada que prevé de 15 a 35 años de prisión cuando se cumplen sus requisitos.
+Una organización usa explosivos contra buses para intimidar y exigir dinero. Si la Fiscalía formaliza la investigación por el nuevo delito, esa actuación puede sustentar la inscripción en el registro.
+También existe una vía de declaración del Consejo de Seguridad y Defensa Nacional. La inscripción administrativa no equivale a una sentencia. La pena requiere una condena judicial.
+Empresas de transporte, víctimas de extorsión y autoridades investigadoras.|Art. 4, arts. 33 a 38 de la Ley 30077, y primera disposición modificatoria, art. 317-C del Código Penal|terrorismo extorsión bandas registro secreto renocte
+1747|building|Organización y registros del INPE|¿Qué cambia al registrar visitas y traslados?
+El decreto reorganiza el Instituto Nacional Penitenciario y le encarga digitalizar progresivamente los registros de visitas, ingresos, salidas y traslados. También precisa cómo se dirige y supervisa la institución.
+Cuando se traslada a un interno, los establecimientos podrían contrastar sus registros electrónicos para comprobar cuándo salió de uno y cuándo llegó al otro.
+La digitalización se hará por etapas. Los capítulos I a V del título III entran en vigor cuando se apruebe el Reglamento de Organización y Funciones del INPE.
+Familiares, personal penitenciario y personas privadas de libertad.|Arts. 7 a 9 y disposiciones finales primera y cuarta|visitas cárceles presos digitalización sunir
+1748|network|Coordinación para la reinserción social|¿Quién acompaña a una persona que sale de prisión?
+El Ministerio de Justicia dirige el sistema penitenciario y coordina con otros sectores. La atención debe considerar los riesgos y necesidades individuales, desde la seguridad hasta la salud y el trabajo.
+Si una persona sale del penal con un tratamiento médico en curso, los servicios de salud pueden coordinar la continuidad de la atención. El sector Trabajo puede facilitar su formación laboral.
+Las entidades deben coordinar dentro de sus competencias. El decreto prevé un reglamento y no garantiza que cada egresado reciba un empleo.
+Personas internas, egresados del sistema y sus familias.|Arts. 6, 9 y 12, literales f y j, y cuarta disposición final|penales trabajo reinserción social salud empleo cárcel INPE
+1749|passport|Control migratorio y cruce de datos|¿Qué información puede verificar Migraciones?
+Migraciones contará con una red de entidades para analizar riesgos y contrastar información. Puede verificar datos en tiempo real cuando existan condiciones técnicas y acuerdos que lo permitan.
+Si hay dudas sobre la vigencia de un documento de residencia, una autoridad habilitada podría verificar ese dato con la entidad que lo administra.
+El intercambio debe respetar la protección de datos y la confidencialidad. El envío de datos a otro país requiere instrumentos habilitantes. La implementación tecnológica es progresiva.
+Viajeros, residentes extranjeros y entidades de control.|Arts. 3 y 4, quinta disposición final y disposición transitoria única|migraciones extranjeros migrantes frontera documentos pasaporte residencia RARM
+1750|leaf|Padrón de productores agrarios|¿Qué pasa si un dato equivocado me deja fuera de un servicio?
+Las entidades del sector agrario deben usar el padrón de productores para identificar posibles beneficiarios de servicios individuales. Si sus datos motivan una restricción, deben explicarla y comunicarla.
+Ana cultiva en una zona afectada por lluvias, pero el padrón todavía indica su parcela anterior. Si por ello le restringen la asistencia técnica, puede pedir que una persona revise la decisión.
+Estar inscrito no garantiza recibir un bono o crédito. Los requisitos específicos de cada programa se mantienen.
+Agricultores y organizaciones que solicitan servicios públicos agrarios.|Arts. 4.1 a 4.4, 5 y 7|agricultura padrón PPA ayuda subvención productor chacra
+1751|cap|Prácticas del Secigra Agrario|¿Qué pasa si se retira la entidad donde hago mis prácticas?
+Las universidades y entidades receptoras deciden si participan en el servicio agrario. Una vez comprometidas, mantienen las obligaciones que asumieron con los estudiantes y egresados asignados, aunque luego se retiren.
+Una universidad deja el programa a mitad de año. Debe cumplir lo que ya ofreció a Rosa, quien está haciendo su servicio con productores rurales.
+El certificado lo emite el Ministerio de Desarrollo Agrario y Riego al culminar el servicio y recibir los informes requeridos. El ejercicio 2026 tiene reglas de transición.
+Estudiantes, egresados, universidades y productores que reciben asistencia.|Arts. 3 a 5 y primera disposición transitoria|universidad estudiantes prácticas agro educación certificado secigra campo
+1752|badge|Ingreso y ascensos en el INPE|¿Terminar el servicio militar da una plaza en un penal?
+El INPE debe organizar concursos de méritos para que quienes culminaron el servicio militar acuartelado puedan incorporarse al área de seguridad. También se revisan la evaluación anual, los ascensos y la disciplina del personal.
+Carlos terminó el servicio militar y quiere trabajar en seguridad penitenciaria. Podrá presentarse a la convocatoria correspondiente y competir por una plaza.
+Haber cumplido el servicio permite concursar. El ingreso exige superar la selección y cumplir los requisitos de idoneidad e integridad. La norma dispone adecuar el reglamento.
+Postulantes y trabajadores de la carrera penitenciaria.|Arts. 3 y 4, arts. 25, 26 y 65 de la Ley 29709, y primera disposición final|trabajo empleo servicio militar ejército concursos carrera penales cárcel
+1753|box|Ayuda directa del INDECI|¿Puede llegar ayuda directamente después de una inundación?
+El Instituto Nacional de Defensa Civil (INDECI) puede entregar bienes de ayuda humanitaria directamente durante los primeros 15 días calendario desde una emergencia o desastre. Se prioriza a personas afectadas o damnificadas en situación vulnerable.
+Una inundación deja aisladas a varias familias. Si se cumplen las condiciones excepcionales, INDECI puede llevarles frazadas y otros suministros directamente durante ese periodo.
+Los 15 días delimitan la facultad excepcional de entrega directa. No son una promesa de entrega ni el final de toda ayuda. Los gobiernos locales y regionales conservan sus responsabilidades.
+Hogares damnificados, municipios y gobiernos regionales.|Art. 3, nueva disposición final novena de la Ley 29664, y disposición final única del decreto|inundaciones lluvias emergencia desastre damnificados huaico víveres ayuda humanitaria
+1754|bridge|Obras en concesión ante emergencias|¿Cómo se puede recuperar una vía que quedó interrumpida?
+En ciertos proyectos de asociación público-privada, ante una emergencia sectorial declarada, las partes pueden acordar intervenciones mediante un acta, sin modificar el contrato. También se adelantan gestiones de terrenos y redes para obras.
+Un huaico corta una carretera concesionada. Si la única forma de recuperar el tránsito temporalmente es un desvío fuera de la concesión, las partes podrían acordarlo con respaldo presupuestal.
+La emergencia debe cumplir los requisitos legales y la atención debe exceder las obligaciones del privado o no serle atribuible. La regla de emergencia rige desde el 12 de diciembre. El resto depende de la modificación reglamentaria.
+Usuarios de carreteras y servicios, entidades públicas y concesionarios.|Art. 2, arts. 34.3 y 59.11.2 de la Ley 32441, y primera disposición final|carretera puentes pavimentos obras ingeniería APP vías concesiones derrumbe
+1755|leaf|Apoyo a productoras rurales e indígenas|¿Una asociación puede pedir ayuda para recuperar su producción?
+El Ministerio de Desarrollo Agrario y Riego puede subvencionar emprendimientos de organizaciones de productoras rurales e indígenas ante El Niño y otros eventos naturales. La ayuda puede cubrir equipos, insumos o asistencia técnica.
+Una asociación de productoras perdió su equipo de procesamiento por inundaciones. Podría solicitar apoyo para reemplazarlo y acreditar el daño, incluso si antes recibió ayuda estatal para ese equipo.
+El otorgamiento depende del presupuesto y de los criterios de selección. Se debe acreditar la pérdida conforme al reglamento y no puede pagarse dos veces la misma pérdida.
+Organizaciones de mujeres dedicadas a la producción agraria.|Art. 3, numerales 3.3 a 3.5 de la Ley 31168, y disposición final única|agricultura mujer mujeres campo subsidio subvención lluvias equipos
+1756|scale|Internación y seguimiento de adolescentes|¿Qué cambia para un adolescente sentenciado por sicariato?
+Para el sicariato se establecen rangos de internación juvenil de 8 a 10 años entre los 14 y menos de 16 años, y de 10 a 12 años entre los 16 y menos de 18. Se crea un programa de intervención reforzada y otro de apoyo al egreso.
+Si una persona tenía 17 años cuando cometió sicariato, el rango previsto es de 10 a 12 años de internación. Al cumplir 18, un juez evalúa su posible traslado al programa reforzado con un informe técnico.
+Se trata de una medida del sistema juvenil. El traslado requiere decisión judicial y la regla se activa por distrito cuando se publica el inicio de funcionamiento del programa correspondiente.
+Adolescentes sujetos a medidas de internación, familias y centros juveniles.|Arts. 3 y 4, arts. 163.4, 175-A y 181-A del Código de Responsabilidad Penal de Adolescentes, y quinta disposición final|menores edad sicariato justicia juvenil centros juveniles sanción penal
+1757|phone|Acceso fiscal a registros de llamadas|¿Puede la Fiscalía saber qué números se comunicaron?
+En investigaciones por delitos específicos, como ciertas formas de extorsión, el fiscal puede pedir datos indispensables a las operadoras sin autorización judicial previa. Incluye números, fecha, duración, datos del abonado e identificadores del equipo.
+Una bodega recibe llamadas de extorsión. La Fiscalía puede pedir el registro de llamadas de la línea investigada. La operadora tiene hasta 48 horas para responder y el fiscal tiene 72 horas desde la recepción para solicitar confirmación judicial.
+La norma no habilita escuchar el contenido de las llamadas por esta vía. Prohíbe los pedidos indiscriminados y exige control judicial posterior. Algunas medidas sobre colaboración eficaz tienen otra fecha de vigencia.
+Usuarios de telefonía, empresas operadoras, víctimas e investigados.|Art. 4, nuevo art. 230-B del Código Procesal Penal, y art. 6 del decreto|celulares espionaje privacidad teléfono policía extorsión datos llamadas fiscales
+1758|water|Agua para viviendas de damnificados|¿Puede avanzar un proyecto de vivienda si falta una red definitiva?
+Los gobiernos regionales deben priorizar en sus planes de agua los terrenos para vivienda social destinados exclusivamente a personas directamente afectadas por El Niño. Con factibilidad condicionada se pueden combinar soluciones temporales y definitivas.
+Un proyecto para familias damnificadas aún no tiene toda la red de agua. Su promotor podría proponer una solución temporal conectada al diseño definitivo. El prestador debe evaluarla y autorizarla.
+La prioridad no otorga dinero ni habilitación urbana automática. Se mantienen las exigencias sanitarias, ambientales y técnicas. Se ordena adecuar también el Reglamento Nacional de Edificaciones.
+Familias damnificadas, promotores de vivienda y prestadores de agua.|Arts. 3 y 4, arts. 4.3 y 21.6 del D. Leg. 1280, y disposición final única|VIS saneamiento viviendas sociales casas agua potable construcción lluvias
+1759|bridge|Predios, tuberías y obras públicas|¿Qué pasa si una tubería cruza el trazado de una obra?
+El decreto cambia las reglas para obtener predios y mover redes que interfieren con una obra. El titular de una red tiene, como regla, 20 días hábiles desde la notificación para informar sobre las interferencias.
+Al proyectar un puente, la entidad solicita a la empresa de agua identificar las tuberías que cruzan la obra. Por complejidad justificada, la empresa podría disponer de hasta 40 días hábiles adicionales para informar.
+Ese plazo es para entregar información, no para mover la red. Además, en el acuerdo especial de adquisición durante expropiación o ejecución coactiva, se exige entrega previa del inmueble y no corresponde el incentivo del 30 %.
+Propietarios, constructoras, entidades públicas y empresas de servicios.|Art. 3, arts. 13.3, 21.8 y 43.1 del D. Leg. 1192. Véanse también los arts. 4 y 5|expropiación vías carreteras terrenos redes cables desagüe infraestructura construcción ingeniería predios
+1760|basket|Compras a la agricultura familiar|¿Cómo puede vender alimentos una asociación al Estado?
+La ley fija un mínimo del 30 % de los requerimientos anuales de alimentos para consumo humano de las entidades comprendidas, con origen en agricultura familiar. Se elimina la exigencia de inscripción en el Registro Nacional de Proveedores para este régimen especial.
+Cuando se aplique el nuevo régimen, una asociación que produce papa podría competir en estas compras sin inscribirse en el registro de proveedores. Deberá acreditar el origen de sus productos con la certificación prevista.
+La regla general entra en vigor con el reglamento adecuado. Hay dos excepciones de vigencia inmediata. Las convocatorias previas conservan sus reglas y la cuota no garantiza una venta a cada productor.
+Familias agricultoras, asociaciones y entidades que compran alimentos.|Arts. 3 y 4, arts. 3 y 6 de la Ley 31071, sexta disposición final y disposición transitoria única|alimentos compra pública RNP agricultura familiar papa mercado proveedores
+1761|shield|Reglas en los penales y apoyo al salir|¿Qué debe hacer el penal antes de que alguien recupere su libertad?
+Al menos seis meses antes de la salida prevista, el equipo del penal debe evaluar la situación familiar, laboral y social de la persona. El decreto también regula visitas, teléfonos, clasificación y vigilancia temporal tras determinadas condenas.
+Si a un interno le quedan seis meses y se detecta que carece de apoyo familiar, el equipo debe atender esa necesidad y, si corresponde, comunicarla a la junta que brinda asistencia después de la salida.
+La evaluación no adelanta la libertad. La vigilancia posterior se refiere a condenas cumplidas por delitos violentos y de alta lesividad. Parte de las reglas de clasificación y tratamiento depende del reglamento.
+Personas privadas de libertad, visitantes, familias y personal del penal.|Arts. 3 y 5, arts. 63-E y 125-A del Código de Ejecución Penal, y disposiciones finales primera a tercera|cárcel liberación presos INPE visitas reinserción vigilancia tratamiento prisión

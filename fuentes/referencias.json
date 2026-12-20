@@ -1,0 +1,12 @@
+{
+  "carta": ["Constitución del Perú · Congreso", "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/index.html"],
+  "ley": ["Ley 32743 · art. 2", "https://busquedas.elperuano.pe/dispositivo/EX/2567343-1"],
+  "congreso": ["Ley 32743 · PDF del Congreso", "https://api.congreso.gob.pe/spley-portal-service/archivo/NDE1NDQz/pdf"],
+  "delegacion": ["TC · Límites de la delegación, fundamentos 13 y 14", "https://www.tc.gob.pe/jurisprudencia/2021/00001-2020-AI.htm"],
+  "datos": ["TC · Control sobre los datos personales", "https://tc.gob.pe/jurisprudencia/2009/02631-2009-HD.pdf"],
+  "juvenil": ["TC · Justicia juvenil y Ley 32330, fundamentos 101 y 102", "https://www.tc.gob.pe/jurisprudencia/2026/00023-2025-AI.html"],
+  "ffaa": ["TC · Uso de la fuerza y actuación militar", "https://www.tc.gob.pe/jurisprudencia/2015/00022-2011-AI.pdf"],
+  "igualdad": ["TC · Igualdad material", "https://www.tc.gob.pe/jurisprudencia/2023/02695-2021-AA.htm"],
+  "demanda": ["Demanda del Colegio de Abogados del Cusco · copia en LP", "https://img.lpderecho.pe/wp-content/uploads/2026/12/Demanda-inconstitucionalidad-parcial-LPDerecho.pdf"],
+  "reporte": ["LP · Publicación del 18 de diciembre de 2026", "https://lpderecho.pe/colegio-demando-la-inconstitucionalidad-del-dl-1757-que-permite-a-fiscales-solicitar-informacion-de-llamadas-telefonicas-sin-autorizacion-judicial-previa-entre-otros/"]
+}
