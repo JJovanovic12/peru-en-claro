@@ -1,0 +1,25 @@
+{
+  "id": "rm751-2026",
+  "date": "2026-12-16",
+  "type": "Norma nacional",
+  "title": "La nota de 0 a 20 irá acompañada de recomendaciones",
+  "reference": "RM 751-2026-MINEDU · art. 1 y anexo, numeral 5.1.2",
+  "scope": "Año escolar 2027 · Educación Básica Regular desde 2.º de primaria y Educación Básica Alternativa. Instituciones públicas y privadas.",
+  "change": "La evaluación sigue siendo formativa. El número comunica el logro y el docente debe indicar cómo mejorar. El Minedu debe precisar la aplicación mediante sus disposiciones.",
+  "example": "Una estudiante obtiene 14 en Comunicación. Además del número, la docente le sugiere justificar su opinión con una cita del cuento y revisar el último párrafo.",
+  "benefit": "Las familias pueden identificar un avance y pedir una acción concreta para continuar en casa.",
+  "risk": "Dos docentes pueden valorar de manera distinta trabajos similares. Un número aislado puede ocultar qué habilidad necesita apoyo.",
+  "action": "Pide ver el criterio de evaluación, una evidencia del trabajo y la orientación para mejorarlo.",
+  "pending": "El numeral 5.1.2 por sí solo no fija pesos, promedios, equivalencias con letras, reglas de promoción ni el formato del registro en SIAGIE.",
+  "source": "https://busquedas.elperuano.pe/dispositivo/EX/2584168-1",
+  "annex": "https://www.drepuno.gob.pe/web/archivos/2026/Comunicaciones/Normas/Norma%20Tecnica%20del%20Ano%20Escolar%202027.pdf#page=7",
+  "coverage": {
+    "inicial": [false, "Inicial", "La escala del numeral 5.1.2 empieza después de este nivel. Pide una descripción de los avances del niño y una actividad que pueda practicar."],
+    "primero": [false, "1.º de primaria", "El numeral 5.1.2 empieza en segundo grado. No deduzcas una nota sobre 20 para primero a partir de esta disposición."],
+    "primaria": [true, "2.º a 6.º de primaria", "En Educación Básica Regular, la escala empieza en segundo de primaria y debe ir acompañada de recomendaciones pedagógicas."],
+    "secundaria": [true, "Secundaria", "La regla incluye secundaria. La evaluación sigue siendo formativa y debe orientar al estudiante sobre cómo mejorar."],
+    "eba": [true, "Básica Alternativa (EBA)", "La norma menciona expresamente la Educación Básica Alternativa. Verifica las orientaciones de tu ciclo y de tu centro."],
+    "ebe": [false, "Básica Especial (EBE)", "El numeral 5.1.2 menciona EBR y EBA. Para Educación Básica Especial hace falta revisar las disposiciones propias de la modalidad."],
+    "superior": [false, "Universidad o instituto", "La RM regula la Educación Básica. En educación superior, revisa el reglamento académico y el sílabo de tu institución."]
+  }
+}
