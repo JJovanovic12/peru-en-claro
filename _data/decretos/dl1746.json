@@ -1,0 +1,44 @@
+{
+  "id": 1746,
+  "date": "2026-11-21",
+  "issued": "2026-11-20",
+  "signer": "Luis Galarreta",
+  "area": "Seguridad ciudadana",
+  "cites": [
+    "2.1.10"
+  ],
+  "source": "https://busquedas.elperuano.pe/dispositivo/NL/2577206-2",
+  "icon": "file",
+  "title": "Registro de organizaciones criminales",
+  "question": "¿Cuándo puede registrarse a una organización?",
+  "rule": "Se crea el RENOCTE, un registro administrativo secreto de organizaciones criminales con prácticas terroristas. Se incorpora una figura penal agravada que prevé de 15 a 35 años de prisión cuando se cumplen sus requisitos.",
+  "sample": "Una organización usa explosivos contra buses para intimidar y exigir dinero. Si la Fiscalía formaliza la investigación por el nuevo delito, esa actuación puede sustentar la inscripción en el registro.",
+  "caveat": "También existe una vía de declaración del Consejo de Seguridad y Defensa Nacional. La inscripción administrativa no equivale a una sentencia. La pena requiere una condena judicial.",
+  "people": "Empresas de transporte, víctimas de extorsión y autoridades investigadoras.",
+  "article": "Art. 4, arts. 33 a 38 de la Ley 30077, y primera disposición modificatoria, art. 317-C del Código Penal",
+  "tags": "terrorismo extorsión bandas registro secreto renocte",
+  "focus": "Registro secreto y consecuencias antes de la sentencia",
+  "articles": "2.24.e, 70, 139.3 y 139.14",
+  "basis": "Art. 4, arts. 33 a 39 de la Ley 30077, segunda disposición final y tercera disposición modificatoria",
+  "advantage": "Relacionar información sobre redes violentas podría facilitar alertas migratorias y acciones de la Unidad de Inteligencia Financiera para congelar fondos vinculados al delito.",
+  "benefits": "Personas y negocios amenazados con explosivos, empresas de transporte y autoridades que rastrean recursos de organizaciones criminales.",
+  "harms": "Personas confundidas con integrantes o colaboradores, y terceros que dependan de fondos afectados por una identificación equivocada.",
+  "risk": "Una inscripción puede basarse en una investigación formalizada o una declaración administrativa. El carácter secreto dificulta discutir errores antes de consecuencias patrimoniales. El riesgo aumenta si una medida preventiva funciona como castigo indefinido sin una condena.",
+  "safeguard": "La ley prevé evaluación periódica. Interesa comprobar que exista una revisión efectiva de identidad, necesidad y duración, con posibilidad de corregir el registro y cuestionar las medidas concretas.",
+  "metric": "Publicar cifras agregadas de revisiones, correcciones y tiempo para levantar restricciones erróneas, sin revelar datos reservados.",
+  "note": "",
+  "sources": [
+    [
+      "Constitución del Perú · Congreso",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/index.html"
+    ],
+    [
+      "Ley 32743 · art. 2",
+      "https://busquedas.elperuano.pe/dispositivo/EX/2567343-1"
+    ],
+    [
+      "TC · Control sobre los datos personales",
+      "https://tc.gob.pe/jurisprudencia/2009/02631-2009-HD.pdf"
+    ]
+  ]
+}

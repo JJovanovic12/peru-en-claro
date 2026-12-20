@@ -1,0 +1,44 @@
+{
+  "id": 1760,
+  "date": "2026-12-18",
+  "issued": "2026-12-17",
+  "signer": "Keiko Fujimori",
+  "area": "Fenómeno El Niño",
+  "cites": [
+    "2.2.4"
+  ],
+  "source": "https://busquedas.elperuano.pe/dispositivo/NL/2585002-1",
+  "icon": "basket",
+  "title": "Compras a la agricultura familiar",
+  "question": "¿Cómo puede vender alimentos una asociación al Estado?",
+  "rule": "La ley fija un mínimo del 30 % de los requerimientos anuales de alimentos para consumo humano de las entidades comprendidas, con origen en agricultura familiar. Se elimina la exigencia de inscripción en el Registro Nacional de Proveedores para este régimen especial.",
+  "sample": "Cuando se aplique el nuevo régimen, una asociación que produce papa podría competir en estas compras sin inscribirse en el registro de proveedores. Deberá acreditar el origen de sus productos con la certificación prevista.",
+  "caveat": "La regla general entra en vigor con el reglamento adecuado. Hay dos excepciones de vigencia inmediata. Las convocatorias previas conservan sus reglas y la cuota no garantiza una venta a cada productor.",
+  "people": "Familias agricultoras, asociaciones y entidades que compran alimentos.",
+  "article": "Arts. 3 y 4, arts. 3 y 6 de la Ley 31071, sexta disposición final y disposición transitoria única",
+  "tags": "alimentos compra pública RNP agricultura familiar papa mercado proveedores",
+  "focus": "Agricultura familiar y competencia en las compras",
+  "articles": "2.2, 76 y 88",
+  "basis": "Arts. 3 y 4, arts. 3 y 6 de la Ley 31071, y sexta disposición final",
+  "advantage": "El mínimo de compra y la dispensa de inscripción en el registro de proveedores pueden abrir un mercado estable a pequeños productores cuando entre en vigor el nuevo régimen.",
+  "benefits": "Productores familiares y asociaciones capaces de acreditar el origen y abastecer a las entidades compradoras.",
+  "harms": "Productores familiares sin acceso a la certificación exigida, otros proveedores que compiten por una menor parte de la compra y usuarios si la oferta local es insuficiente.",
+  "risk": "El trato preferente tiene un fin de promoción agraria. Si la única vía de certificación resulta costosa o inaccesible, la simplificación podría crear otra barrera. La compra especial también debe preservar criterios objetivos y buen uso del dinero público.",
+  "safeguard": "Comprobar el costo de certificar el origen, la publicidad en la plataforma de contrataciones y cómo se acredita la falta de oferta. La cuota anual no equivale a un contrato individual garantizado.",
+  "metric": "Medir proveedores familiares nuevos, costo de certificación, precios comparables y entregas conformes por región.",
+  "note": "",
+  "sources": [
+    [
+      "Constitución del Perú · Congreso",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/index.html"
+    ],
+    [
+      "Ley 32743 · art. 2",
+      "https://busquedas.elperuano.pe/dispositivo/EX/2567343-1"
+    ],
+    [
+      "TC · Igualdad material",
+      "https://www.tc.gob.pe/jurisprudencia/2023/02695-2021-AA.htm"
+    ]
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": 1742,
+  "date": "2026-11-08",
+  "issued": "2026-11-07",
+  "signer": "Keiko Fujimori",
+  "area": "Seguridad ciudadana",
+  "cites": [
+    "2.1.5"
+  ],
+  "source": "https://busquedas.elperuano.pe/dispositivo/NL/2572852-1",
+  "icon": "shield",
+  "title": "Militares en los exteriores de los penales",
+  "question": "¿Quién puede vigilar los accesos a una cárcel?",
+  "rule": "Cuando se declara en emergencia un penal, las Fuerzas Armadas pueden reforzar temporalmente la seguridad exterior en coordinación con el Instituto Nacional Penitenciario (INPE).",
+  "sample": "Si hay riesgo de que entren objetos prohibidos desde la calle, una patrulla militar podría reforzar la vigilancia del perímetro y de los accesos autorizados.",
+  "caveat": "La intervención es excepcional. Su alcance depende de la declaratoria y de la autorización. La vigilancia exterior no supone asumir la administración del penal.",
+  "people": "Familias que visitan penales, vecinos y personal de seguridad.",
+  "article": "Arts. 4 y 5",
+  "tags": "FFAA militares ejército cárcel prisión presos",
+  "focus": "Hasta dónde llega el apoyo militar",
+  "articles": "137.1, 165, 166 y 2.11",
+  "basis": "Arts. 4 y 5.2.m, tercera disposición final y Ley 32743, numeral 2.1.5",
+  "advantage": "La vigilancia del perímetro y la detección de drones podrían reducir el ingreso de objetos prohibidos y liberar personal del INPE para tareas dentro del penal.",
+  "benefits": "El personal penitenciario, las familias de los internos y los vecinos expuestos a intentos de rescate.",
+  "harms": "Vecinos, visitantes y conductores si se extienden los controles a calles sin conexión real con el riesgo.",
+  "risk": "La ley habilita seguridad exterior excepcional. El apoyo militar a controles de identidad y traslados exige justificar el alcance de cada operación. Convertirlo en control policial rutinario podría restringir el tránsito sin una base suficiente.",
+  "safeguard": "Comprobar quién dirige la intervención, su duración y las vías comprendidas. El apoyo a la Policía en una verificación de identidad debe diferenciarse de una actuación militar autónoma.",
+  "metric": "Contrastar los incidentes en el perímetro con las quejas por controles indebidos, por penal y mes.",
+  "note": "",
+  "sources": [
+    [
+      "Constitución del Perú · Congreso",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/index.html"
+    ],
+    [
+      "Ley 32743 · art. 2",
+      "https://busquedas.elperuano.pe/dispositivo/EX/2567343-1"
+    ],
+    [
+      "TC · Uso de la fuerza y actuación militar",
+      "https://www.tc.gob.pe/jurisprudencia/2015/00022-2011-AI.pdf"
+    ]
+  ]
+}

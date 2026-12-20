@@ -1,0 +1,46 @@
+{
+  "id": 1759,
+  "date": "2026-12-15",
+  "issued": "2026-12-14",
+  "signer": "Keiko Fujimori",
+  "area": "Fenómeno El Niño",
+  "cites": [
+    "2.2.8",
+    "2.2.9",
+    "2.2.10"
+  ],
+  "source": "https://busquedas.elperuano.pe/dispositivo/NL/2583688-1",
+  "icon": "bridge",
+  "title": "Predios, tuberías y obras públicas",
+  "question": "¿Qué pasa si una tubería cruza el trazado de una obra?",
+  "rule": "El decreto cambia las reglas para obtener predios y mover redes que interfieren con una obra. El titular de una red tiene, como regla, 20 días hábiles desde la notificación para informar sobre las interferencias.",
+  "sample": "Al proyectar un puente, la entidad solicita a la empresa de agua identificar las tuberías que cruzan la obra. Por complejidad justificada, la empresa podría disponer de hasta 40 días hábiles adicionales para informar.",
+  "caveat": "Ese plazo es para entregar información, no para mover la red. Además, en el acuerdo especial de adquisición durante expropiación o ejecución coactiva, se exige entrega previa del inmueble y no corresponde el incentivo del 30 %.",
+  "people": "Propietarios, constructoras, entidades públicas y empresas de servicios.",
+  "article": "Art. 3, arts. 13.3, 21.8 y 43.1 del D. Leg. 1192. Véanse también los arts. 4 y 5",
+  "tags": "expropiación vías carreteras terrenos redes cables desagüe infraestructura construcción ingeniería predios",
+  "focus": "Terrenos, servidumbres y patrimonio arqueológico",
+  "articles": "21, 70 y 104",
+  "basis": "Art. 3, arts. 21.8 y 43.1, y art. 4, disposiciones 38.ª y 40.ª del D. Leg. 1192. Ley 32743, numerales 2.2.8 y 2.2.10",
+  "advantage": "Identificar las redes antes de excavar y resolver el uso de una franja de terreno podría evitar paralizaciones de puentes, drenajes y carreteras.",
+  "benefits": "Vecinos que necesitan infraestructura, entidades ejecutoras y contratistas que dependen de información sobre redes.",
+  "harms": "Propietarios afectados por una servidumbre y comunidades que podrían perder restos arqueológicos aún no identificados.",
+  "risk": "Una servidumbre forzosa desproporcionada puede limitar el uso real de un predio. Además, en ciertos trabajos para mover redes se exime del certificado de inexistencia de restos en superficie y del plan de monitoreo arqueológico. Un hallazgo tardío puede llegar después del daño. Debe examinarse si la habilitación para agilizar trámites cubría ese alcance.",
+  "safeguard": "La resolución de servidumbre debe precisar área, plazo y compensación. El pago o consignación es previo salvo disposición legal distinta. Si aparecen evidencias arqueológicas, siguen aplicándose las reglas del Ministerio de Cultura. Conviene evaluar el riesgo antes de excavar.",
+  "metric": "Auditar compensaciones previas, hallazgos imprevistos, daños documentados y días de obra evitados o perdidos.",
+  "note": "",
+  "sources": [
+    [
+      "Constitución del Perú · Congreso",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/index.html"
+    ],
+    [
+      "Ley 32743 · art. 2",
+      "https://busquedas.elperuano.pe/dispositivo/EX/2567343-1"
+    ],
+    [
+      "TC · Límites de la delegación, fundamentos 13 y 14",
+      "https://www.tc.gob.pe/jurisprudencia/2021/00001-2020-AI.htm"
+    ]
+  ]
+}

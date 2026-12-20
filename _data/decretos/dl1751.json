@@ -1,0 +1,44 @@
+{
+  "id": 1751,
+  "date": "2026-12-06",
+  "issued": "2026-12-05",
+  "signer": "Keiko Fujimori",
+  "area": "Fenómeno El Niño",
+  "cites": [
+    "2.2.5"
+  ],
+  "source": "https://busquedas.elperuano.pe/dispositivo/NL/2582038-3",
+  "icon": "cap",
+  "title": "Prácticas del Secigra Agrario",
+  "question": "¿Qué pasa si se retira la entidad donde hago mis prácticas?",
+  "rule": "Las universidades y entidades receptoras deciden si participan en el servicio agrario. Una vez comprometidas, mantienen las obligaciones que asumieron con los estudiantes y egresados asignados, aunque luego se retiren.",
+  "sample": "Una universidad deja el programa a mitad de año. Debe cumplir lo que ya ofreció a Rosa, quien está haciendo su servicio con productores rurales.",
+  "caveat": "El certificado lo emite el Ministerio de Desarrollo Agrario y Riego al culminar el servicio y recibir los informes requeridos. El ejercicio 2026 tiene reglas de transición.",
+  "people": "Estudiantes, egresados, universidades y productores que reciben asistencia.",
+  "article": "Arts. 3 a 5 y primera disposición transitoria",
+  "tags": "universidad estudiantes prácticas agro educación certificado secigra campo",
+  "focus": "Continuidad de las prácticas agrarias",
+  "articles": "2.2, 13 y 16",
+  "basis": "Arts. 3 a 5 y primera disposición transitoria",
+  "advantage": "Mantener las obligaciones ya asumidas reduce la posibilidad de que un estudiante pierda su periodo de servicio o su certificado si una entidad decide retirarse.",
+  "benefits": "Estudiantes y egresados asignados, además de productores de bajos ingresos que reciben asistencia.",
+  "harms": "Alumnos de zonas con pocas entidades receptoras y productores alejados si la participación voluntaria concentra las plazas en ciudades grandes.",
+  "risk": "La adhesión voluntaria puede dejar diferencias territoriales. El problema constitucional surgiría si, ante situaciones equivalentes, se niegan sin razón oportunidades de formación o la certificación de un servicio efectivo.",
+  "safeguard": "Publicar la distribución de plazas, el responsable de completar los informes y las alternativas de continuidad. Conservar la constancia del periodo efectivamente prestado.",
+  "metric": "Comparar plazas rurales, abandonos de entidades y días hasta la entrega del certificado por región.",
+  "note": "",
+  "sources": [
+    [
+      "Constitución del Perú · Congreso",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/index.html"
+    ],
+    [
+      "Ley 32743 · art. 2",
+      "https://busquedas.elperuano.pe/dispositivo/EX/2567343-1"
+    ],
+    [
+      "TC · Igualdad material",
+      "https://www.tc.gob.pe/jurisprudencia/2023/02695-2021-AA.htm"
+    ]
+  ]
+}

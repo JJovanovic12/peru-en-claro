@@ -1,0 +1,44 @@
+{
+  "id": 1745,
+  "date": "2026-11-21",
+  "issued": "2026-11-20",
+  "signer": "Luis Galarreta",
+  "area": "Seguridad ciudadana",
+  "cites": [
+    "2.1.4"
+  ],
+  "source": "https://busquedas.elperuano.pe/dispositivo/NL/2577206-1",
+  "icon": "building",
+  "title": "Obras de infraestructura penitenciaria",
+  "question": "¿Quién se encarga de construir o ampliar un penal?",
+  "rule": "El Ministerio de Defensa asume la planificación, evaluación, ejecución y supervisión de inversiones en establecimientos penitenciarios y de medio libre. La norma organiza el traspaso de funciones desde Justicia.",
+  "sample": "Si se proyecta un nuevo pabellón, el sector Defensa se encargará de la inversión una vez transferida la función. El sector Justicia seguirá a cargo del tratamiento y la custodia de las personas internas.",
+  "caveat": "Durante la transferencia, cada entidad conserva las obligaciones que le correspondan y las obras deben continuar. La norma por sí sola no entrega nuevas plazas carcelarias.",
+  "people": "Equipos de obra, contratistas, autoridades penitenciarias e internos.",
+  "article": "Art. 3, nuevo art. 3-A del D. Leg. 1229, y disposición transitoria única",
+  "tags": "obras públicas construcción ingeniería cárceles infraestructura proyectos inversión",
+  "focus": "Quién responde por la calidad de los penales",
+  "articles": "76, 82 y 139.21",
+  "basis": "Art. 3, nuevo art. 3-A del D. Leg. 1229 y disposición transitoria única",
+  "advantage": "Concentrar el ciclo de inversión en Defensa podría reducir las demoras entre diseño, contratación y ejecución de ampliaciones.",
+  "benefits": "Internos y trabajadores si se entregan espacios habitables. Los equipos de obra tendrían un responsable sectorial para la inversión.",
+  "harms": "Personas recluidas y personal de Justicia si reciben edificios difíciles de operar. Los contribuyentes asumirían el costo de subsanar deficiencias.",
+  "risk": "Separar a quien construye de quien administra puede diluir responsabilidades. Una obra terminada que carezca de ventilación, agua o áreas de atención comprometería el derecho a instalaciones adecuadas. El traslado de funciones no exime del control del gasto.",
+  "safeguard": "Hacer que el INPE valide los requisitos de operación antes de licitar y al recibir la obra. Identificar por escrito quién corrige defectos durante la transferencia.",
+  "metric": "Comparar plazas entregadas con plazas efectivamente utilizables seis meses después, costo por plaza y observaciones pendientes.",
+  "note": "",
+  "sources": [
+    [
+      "Constitución del Perú · Congreso",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/index.html"
+    ],
+    [
+      "Ley 32743 · art. 2",
+      "https://busquedas.elperuano.pe/dispositivo/EX/2567343-1"
+    ],
+    [
+      "TC · Límites de la delegación, fundamentos 13 y 14",
+      "https://www.tc.gob.pe/jurisprudencia/2021/00001-2020-AI.htm"
+    ]
+  ]
+}

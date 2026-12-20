@@ -1,0 +1,44 @@
+{
+  "id": 1753,
+  "date": "2026-12-08",
+  "issued": "2026-12-07",
+  "signer": "Keiko Fujimori",
+  "area": "Fenómeno El Niño",
+  "cites": [
+    "2.2.1"
+  ],
+  "source": "https://busquedas.elperuano.pe/dispositivo/NL/2582379-1",
+  "icon": "box",
+  "title": "Ayuda directa del INDECI",
+  "question": "¿Puede llegar ayuda directamente después de una inundación?",
+  "rule": "El Instituto Nacional de Defensa Civil (INDECI) puede entregar bienes de ayuda humanitaria directamente durante los primeros 15 días calendario desde una emergencia o desastre. Se prioriza a personas afectadas o damnificadas en situación vulnerable.",
+  "sample": "Una inundación deja aisladas a varias familias. Si se cumplen las condiciones excepcionales, INDECI puede llevarles frazadas y otros suministros directamente durante ese periodo.",
+  "caveat": "Los 15 días delimitan la facultad excepcional de entrega directa. No son una promesa de entrega ni el final de toda ayuda. Los gobiernos locales y regionales conservan sus responsabilidades.",
+  "people": "Hogares damnificados, municipios y gobiernos regionales.",
+  "article": "Art. 3, nueva disposición final novena de la Ley 29664, y disposición final única del decreto",
+  "tags": "inundaciones lluvias emergencia desastre damnificados huaico víveres ayuda humanitaria",
+  "focus": "Ayuda rápida y reparto equitativo",
+  "articles": "2.2, 44 y 82",
+  "basis": "Art. 3, novena disposición final de la Ley 29664, y disposición final única",
+  "advantage": "La entrega directa del INDECI durante los primeros 15 días puede ahorrar un traslado adicional y llegar antes a familias aisladas cuando la capacidad local está desbordada.",
+  "benefits": "Población vulnerable afectada por un desastre, sobre todo donde los almacenes o accesos municipales sufrieron daños.",
+  "harms": "Familias sin documentos, asentamientos de difícil acceso y hogares ausentes de los padrones locales si se duplican entregas en otros lugares.",
+  "risk": "La urgencia permite priorizar por necesidad. Repartir según cercanía, afinidad política o una lista incompleta, sin una justificación verificable, podría vulnerar la igualdad y dificultar el control de los bienes públicos.",
+  "safeguard": "Cruzar entregas con gobiernos regionales y locales, conservar constancias sencillas y permitir que los hogares omitidos reporten la falta de atención sin divulgar sus datos.",
+  "metric": "Comparar tiempo hasta la primera entrega, cobertura de hogares vulnerables y duplicaciones por localidad.",
+  "note": "",
+  "sources": [
+    [
+      "Constitución del Perú · Congreso",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/index.html"
+    ],
+    [
+      "Ley 32743 · art. 2",
+      "https://busquedas.elperuano.pe/dispositivo/EX/2567343-1"
+    ],
+    [
+      "TC · Igualdad material",
+      "https://www.tc.gob.pe/jurisprudencia/2023/02695-2021-AA.htm"
+    ]
+  ]
+}

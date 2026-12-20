@@ -1,0 +1,44 @@
+{
+  "id": 1758,
+  "date": "2026-12-15",
+  "issued": "2026-12-14",
+  "signer": "Keiko Fujimori",
+  "area": "Fenómeno El Niño",
+  "cites": [
+    "2.2.12"
+  ],
+  "source": "https://busquedas.elperuano.pe/dispositivo/NL/2583679-4",
+  "icon": "water",
+  "title": "Agua para viviendas de damnificados",
+  "question": "¿Puede avanzar un proyecto de vivienda si falta una red definitiva?",
+  "rule": "Los gobiernos regionales deben priorizar en sus planes de agua los terrenos para vivienda social destinados exclusivamente a personas directamente afectadas por El Niño. Con factibilidad condicionada se pueden combinar soluciones temporales y definitivas.",
+  "sample": "Un proyecto para familias damnificadas aún no tiene toda la red de agua. Su promotor podría proponer una solución temporal conectada al diseño definitivo. El prestador debe evaluarla y autorizarla.",
+  "caveat": "La prioridad no otorga dinero ni habilitación urbana automática. Se mantienen las exigencias sanitarias, ambientales y técnicas. Se ordena adecuar también el Reglamento Nacional de Edificaciones.",
+  "people": "Familias damnificadas, promotores de vivienda y prestadores de agua.",
+  "article": "Arts. 3 y 4, arts. 4.3 y 21.6 del D. Leg. 1280, y disposición final única",
+  "tags": "VIS saneamiento viviendas sociales casas agua potable construcción lluvias",
+  "focus": "Agua segura durante y después de la emergencia",
+  "articles": "2.2, 7 y 7-A",
+  "basis": "Arts. 3 y 4, arts. 4.3 y 21.6 del D. Leg. 1280, y disposición final única",
+  "advantage": "Combinar instalaciones temporales y definitivas puede acelerar la ocupación segura de viviendas mientras se termina una red, si el prestador autoriza la solución.",
+  "benefits": "Familias directamente damnificadas por El Niño y proyectos sociales destinados exclusivamente a ellas que tienen factibilidad condicionada.",
+  "harms": "Familias de proyectos mixtos que no califican para esta prioridad y residentes que podrían quedar durante años con una solución provisional deficiente.",
+  "risk": "La prioridad responde al daño sufrido. Si las instalaciones temporales ofrecen agua insegura o quedan sin mantenimiento, se comprometen el derecho al agua y la salud. Excluir proyectos mixtos también exige una justificación frente a hogares con daños equivalentes.",
+  "safeguard": "La norma mantiene requisitos sanitarios y autorización del prestador. Antes de ocupar las viviendas conviene identificar al operador, quién cubre los costos y en qué fecha se conectará la red definitiva.",
+  "metric": "Medir continuidad del servicio, controles de calidad del agua y proporción de proyectos que completan la transición en el plazo previsto.",
+  "note": "",
+  "sources": [
+    [
+      "Constitución del Perú · Congreso",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/index.html"
+    ],
+    [
+      "Ley 32743 · art. 2",
+      "https://busquedas.elperuano.pe/dispositivo/EX/2567343-1"
+    ],
+    [
+      "TC · Igualdad material",
+      "https://www.tc.gob.pe/jurisprudencia/2023/02695-2021-AA.htm"
+    ]
+  ]
+}

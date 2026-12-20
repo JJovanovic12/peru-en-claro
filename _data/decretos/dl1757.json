@@ -1,0 +1,49 @@
+{
+  "id": 1757,
+  "date": "2026-12-15",
+  "issued": "2026-12-14",
+  "signer": "Keiko Fujimori",
+  "area": "Seguridad ciudadana",
+  "cites": [
+    "2.1.3",
+    "2.1.8"
+  ],
+  "source": "https://busquedas.elperuano.pe/dispositivo/NL/2583679-3",
+  "icon": "phone",
+  "title": "Acceso fiscal a registros de llamadas",
+  "question": "¿Puede la Fiscalía saber qué números se comunicaron?",
+  "rule": "En investigaciones por delitos específicos, como ciertas formas de extorsión, el fiscal puede pedir datos indispensables a las operadoras sin autorización judicial previa. Incluye números, fecha, duración, datos del abonado e identificadores del equipo.",
+  "sample": "Una bodega recibe llamadas de extorsión. La Fiscalía puede pedir el registro de llamadas de la línea investigada. La operadora tiene hasta 48 horas para responder y el fiscal tiene 72 horas desde la recepción para solicitar confirmación judicial.",
+  "caveat": "La norma no habilita escuchar el contenido de las llamadas por esta vía. Prohíbe los pedidos indiscriminados y exige control judicial posterior. Algunas medidas sobre colaboración eficaz tienen otra fecha de vigencia.",
+  "people": "Usuarios de telefonía, empresas operadoras, víctimas e investigados.",
+  "article": "Art. 4, nuevo art. 230-B del Código Procesal Penal, y art. 6 del decreto",
+  "tags": "celulares espionaje privacidad teléfono policía extorsión datos llamadas fiscales",
+  "focus": "Quién debe autorizar el acceso a datos de llamadas",
+  "articles": "2.6, 2.10, 104 y 139.3",
+  "basis": "Arts. 3, 4 y 6. Nuevo art. 230-B del Código Procesal Penal",
+  "advantage": "Conseguir con rapidez números, horas y duración de llamadas puede ayudar a relacionar varias denuncias por extorsión antes de que la red cambie de líneas.",
+  "benefits": "Víctimas que siguen recibiendo amenazas y equipos que investigan los delitos expresamente enumerados.",
+  "harms": "Abonados, contactos ajenos al delito y personas cuyas comunicaciones revelen relaciones confidenciales, como una fuente periodística o un paciente.",
+  "risk": "Una lista de llamadas puede revelar vínculos privados aun sin incluir audio. La controversia es si estos datos están cubiertos por la exigencia de orden judicial previa del artículo 2.10. Si lo están, la confirmación posterior llegaría cuando la Fiscalía ya conoce la información.",
+  "safeguard": "El fiscal debe justificar la necesidad, evitar solicitudes genéricas y pedir confirmación judicial en 72 horas desde la recepción. Resulta clave controlar los datos de terceros y el destino de la información si el juez rechaza el pedido.",
+  "metric": "Publicar estadísticas sobre pedidos, confirmaciones denegadas, plazos y tratamiento de datos que no guardaban relación con el caso.",
+  "note": "El Colegio de Abogados del Cusco cuestionó partes de los artículos 3 y 4. Entre otros puntos, pidió declarar inconstitucional el artículo 230-B. El escrito se difundió el 18 de diciembre de 2026. Esta ficha documenta lo solicitado por la parte demandante, sin afirmar que el Tribunal haya admitido o resuelto la demanda.",
+  "sources": [
+    [
+      "Constitución del Perú · Congreso",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/index.html"
+    ],
+    [
+      "Ley 32743 · art. 2",
+      "https://busquedas.elperuano.pe/dispositivo/EX/2567343-1"
+    ],
+    [
+      "Demanda del Colegio de Abogados del Cusco · copia en LP",
+      "https://img.lpderecho.pe/wp-content/uploads/2026/12/Demanda-inconstitucionalidad-parcial-LPDerecho.pdf"
+    ],
+    [
+      "LP · Publicación del 18 de diciembre de 2026",
+      "https://lpderecho.pe/colegio-demando-la-inconstitucionalidad-del-dl-1757-que-permite-a-fiscales-solicitar-informacion-de-llamadas-telefonicas-sin-autorizacion-judicial-previa-entre-otros/"
+    ]
+  ]
+}

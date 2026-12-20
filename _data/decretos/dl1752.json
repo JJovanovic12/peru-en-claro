@@ -1,0 +1,44 @@
+{
+  "id": 1752,
+  "date": "2026-12-08",
+  "issued": "2026-12-07",
+  "signer": "Keiko Fujimori",
+  "area": "Seguridad ciudadana",
+  "cites": [
+    "2.1.4"
+  ],
+  "source": "https://busquedas.elperuano.pe/dispositivo/NL/2582375-1",
+  "icon": "badge",
+  "title": "Ingreso y ascensos en el INPE",
+  "question": "¿Terminar el servicio militar da una plaza en un penal?",
+  "rule": "El INPE debe organizar concursos de méritos para que quienes culminaron el servicio militar acuartelado puedan incorporarse al área de seguridad. También se revisan la evaluación anual, los ascensos y la disciplina del personal.",
+  "sample": "Carlos terminó el servicio militar y quiere trabajar en seguridad penitenciaria. Podrá presentarse a la convocatoria correspondiente y competir por una plaza.",
+  "caveat": "Haber cumplido el servicio permite concursar. El ingreso exige superar la selección y cumplir los requisitos de idoneidad e integridad. La norma dispone adecuar el reglamento.",
+  "people": "Postulantes y trabajadores de la carrera penitenciaria.",
+  "article": "Arts. 3 y 4, arts. 25, 26 y 65 de la Ley 29709, y primera disposición final",
+  "tags": "trabajo empleo servicio militar ejército concursos carrera penales cárcel",
+  "focus": "Mérito y pruebas de confianza en el INPE",
+  "articles": "2.2, 2.7, 26.1 y 139.3",
+  "basis": "Art. 3, arts. 25 y 26 de la Ley 29709, y art. 4, nuevo art. 65",
+  "advantage": "Los concursos y las evaluaciones anuales pueden vincular la responsabilidad de cada puesto con la capacidad demostrada, en especial en seguridad e inteligencia.",
+  "benefits": "Postulantes que cumplen los requisitos, personal con buen desempeño y usuarios de un servicio penitenciario más profesional.",
+  "harms": "Servidores que decidan no participar en pruebas facultativas o que reciban una evaluación negativa basada en criterios poco claros.",
+  "risk": "Una prueba de confianza voluntaria perdería ese carácter si rechazarla cerrara el paso a un ascenso. Usar datos íntimos ajenos a la función también pondría en cuestión la igualdad de oportunidades y la privacidad laboral.",
+  "safeguard": "La norma indica que la prueba es complementaria y su resultado no determina la aprobación. Conviene comprobar que las decisiones señalen méritos verificables y permitan objeciones.",
+  "metric": "Auditar ascensos y decisiones revisadas para detectar si la falta de participación en una prueba voluntaria se usó como penalidad.",
+  "note": "",
+  "sources": [
+    [
+      "Constitución del Perú · Congreso",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/index.html"
+    ],
+    [
+      "Ley 32743 · art. 2",
+      "https://busquedas.elperuano.pe/dispositivo/EX/2567343-1"
+    ],
+    [
+      "TC · Control sobre los datos personales",
+      "https://tc.gob.pe/jurisprudencia/2009/02631-2009-HD.pdf"
+    ]
+  ]
+}

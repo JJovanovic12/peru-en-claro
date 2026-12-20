@@ -30,17 +30,38 @@ const paths={
 };
 const icon=k=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+paths[k]+'"/></svg>';
 all('[data-icon]').forEach(el=>el.innerHTML=icon(el.dataset.icon));
-const shortDate=(s,full=false)=>{const [,m,d]=s.split('-');return +d+(full?' de ':' ')+(m==='11'?(full?'noviembre':'nov'):(full?'diciembre':'dic'))+(full?' de 2026':'')};
+const {shortDate,leerCatalogo}=Catalogo;
+const {normas,errores}=leerCatalogo(typeof fichasPublicadas==='undefined'?{}:fichasPublicadas);
+if(errores.length||!normas.length){
+ const alerta=$('#problema');
+ alerta.hidden=false;
+ alerta.textContent='Hay fichas que no se pudieron cargar. El total puede ser parcial. Recarga la página o consulta El Peruano.';
+}
+if(!normas.length)throw new Error('Fichas no disponibles');
+const ultima=normas.at(-1);
+$('#conteo').textContent=normas.length;
+document.title=normas.length+' decretos legislativos · Perú en claro';
+$('#ultima').textContent='Última publicación incluida · '+shortDate(ultima.date)+' '+ultima.date.slice(0,4);
+const firmantes=new Set(normas.map(d=>d.signer));
+for(const nombre of firmantes){
+ const group=$('.sign'), button=document.createElement('button'), count=document.createElement('strong');
+ if(group.querySelector('button')){const line=document.createElement('span');line.className='vline';group.append(line)}
+ count.textContent=normas.filter(d=>d.signer===nombre).length;
+ button.dataset.sign=nombre;
+ button.append(nombre+' ',count);
+ group.append(button);
+ $('#firma').add(new Option(nombre,nombre));
+}
 const tone=d=>d.area.startsWith('Seg')?'sec':'fen';
 const areas=['Todos','Seguridad ciudadana','Fenómeno El Niño'];
 const mobile=matchMedia('(max-width:760px)');
 const modal=$('#mobile');
-let current=1744,area=0,asc=true,results=[],view='decretos',onDay='2026-12-15';
+let current=ultima.id,area=0,asc=false,results=[],view='decretos',onDay=ultima.date;
 const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 function filter(){
  const signer=$('#firma').value;
  const query=normalize($('#query').value.trim()).replace(/^d\.?\s*(?:leg\.?|l\.?)\s*/,'').split(/\s+/);
- results=normas.filter(d=>(!area||d.area===areas[area])&&(!signer||d.signer===signer)&&query.every(q=>normalize([d.id,d.title,d.question,d.people,d.rule,d.sample,d.caveat,d.tags,d.signer,d.area,d.focus,d.risk,d.benefits,d.harms,d.articles,d.note,d.advantage,...d.cites].join(' ')).includes(q)));
+ results=normas.filter(d=>(!area||d.area===areas[area])&&(!signer||d.signer===signer)&&query.every(q=>normalize([d.id,d.title,d.question,d.people,d.rule,d.sample,d.caveat,d.tags,d.signer,d.area,d.focus,d.risk,d.benefits,d.harms,d.articles,d.note,d.advantage,d.metric,d.safeguard,d.basis,...d.cites].join(' ')).includes(q)));
  if(!asc)results.reverse();
  if(!results.some(d=>d.id===current))current=results[0]?.id;
  const isFiltered=!!(signer||area||$('#query').value);
@@ -58,7 +79,7 @@ function filter(){
  render(false);
 }
 function row(d){
- return '<button class="row '+tone(d)+'" data-dl="'+d.id+'"><span class="pic">'+icon(d.icon)+'</span><span class="rowText"><span class="rowMeta"><span class="num">D. Leg. '+d.id+'</span> · '+shortDate(d.date)+'</span><span class="rowTitle">'+d.title+'</span></span><span class="chev">'+icon('next')+'</span></button>';
+ return '<button class="row '+tone(d)+'" data-dl="'+d.id+'"><span class="pic">'+icon(paths[d.icon]?d.icon:'file')+'</span><span class="rowText"><span class="rowMeta"><span class="num">D. Leg. '+d.id+'</span> · '+shortDate(d.date)+'</span><span class="rowTitle">'+d.title+'</span></span><span class="chev">'+icon('next')+'</span></button>';
 }
 function analysis(d){
  const context=d.note?'<div class="challenge"><h3>Cuestionamiento documentado</h3><p>'+d.note+'</p></div>':'';
@@ -145,10 +166,11 @@ document.addEventListener('click',e=>{
  if(day){onDay=day.dataset.day;timeline()}
 });
 const days=[...new Set(normas.map(d=>d.date))];
+const escala=5/Math.max(5,...days.map(dt=>normas.filter(d=>d.date===dt).length));
 $('#bars').innerHTML=days.map(dt=>{
  const group=normas.filter(n=>n.date===dt);
  const a=group.filter(n=>tone(n)==='sec').length,b=group.length-a;
- const segment=(t,n)=>n?'<span class="'+t+'" style="--count:'+n+'">'+n+'</span>':'';
+ const segment=(t,n)=>n?'<span class="'+t+'" style="--count:'+(n*escala)+'">'+n+'</span>':'';
  return '<button class="day" data-day="'+dt+'" aria-label="'+shortDate(dt,true)+', '+a+' de seguridad, '+b+' de El Niño"><b>'+group.length+'</b><span class="stack'+(a*b?'':' mono')+'" >'+segment('fen',b)+segment('sec',a)+'</span><small>'+shortDate(dt)+'</small></button>';
 }).join('');
 function timeline(){

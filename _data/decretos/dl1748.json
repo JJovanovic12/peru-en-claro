@@ -1,0 +1,44 @@
+{
+  "id": 1748,
+  "date": "2026-11-25",
+  "issued": "2026-11-24",
+  "signer": "Keiko Fujimori",
+  "area": "Seguridad ciudadana",
+  "cites": [
+    "2.1.4"
+  ],
+  "source": "https://busquedas.elperuano.pe/dispositivo/NL/2578190-1",
+  "icon": "network",
+  "title": "Coordinación para la reinserción social",
+  "question": "¿Quién acompaña a una persona que sale de prisión?",
+  "rule": "El Ministerio de Justicia dirige el sistema penitenciario y coordina con otros sectores. La atención debe considerar los riesgos y necesidades individuales, desde la seguridad hasta la salud y el trabajo.",
+  "sample": "Si una persona sale del penal con un tratamiento médico en curso, los servicios de salud pueden coordinar la continuidad de la atención. El sector Trabajo puede facilitar su formación laboral.",
+  "caveat": "Las entidades deben coordinar dentro de sus competencias. El decreto prevé un reglamento y no garantiza que cada egresado reciba un empleo.",
+  "people": "Personas internas, egresados del sistema y sus familias.",
+  "article": "Arts. 6, 9 y 12, literales f y j, y cuarta disposición final",
+  "tags": "penales trabajo reinserción social salud empleo cárcel INPE",
+  "focus": "Reinserción y uso de datos personales",
+  "articles": "2.6, 7 y 139.22",
+  "basis": "Arts. 6, 9, 12 y 14",
+  "advantage": "Coordinar Justicia, Salud y Trabajo podría evitar que el tratamiento médico o la capacitación terminen el mismo día en que alguien sale de prisión.",
+  "benefits": "Personas que egresan, familias que las reciben y comunidades que necesitan una reinserción sostenible.",
+  "harms": "Egresados con antecedentes o información clínica sensible si una alerta de riesgo injustificada les cierra el acceso a servicios.",
+  "risk": "Compartir información puede mejorar la atención, pero una clasificación sin revisión podría perpetuar el estigma. Divulgar datos médicos innecesarios o negar servicios por una categoría de riesgo afectaría la intimidad y la finalidad de reinserción.",
+  "safeguard": "Diferenciar los datos que necesita un centro de salud de los que requiere una oficina de empleo. Revisar el riesgo individual y documentar las derivaciones.",
+  "metric": "Seguir, de forma anónima, la continuidad de tratamientos y el acceso a formación a 90 días del egreso.",
+  "note": "",
+  "sources": [
+    [
+      "Constitución del Perú · Congreso",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/index.html"
+    ],
+    [
+      "Ley 32743 · art. 2",
+      "https://busquedas.elperuano.pe/dispositivo/EX/2567343-1"
+    ],
+    [
+      "TC · Control sobre los datos personales",
+      "https://tc.gob.pe/jurisprudencia/2009/02631-2009-HD.pdf"
+    ]
+  ]
+}

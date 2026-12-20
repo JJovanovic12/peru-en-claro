@@ -1,0 +1,44 @@
+{
+  "id": 1755,
+  "date": "2026-12-15",
+  "issued": "2026-12-14",
+  "signer": "Keiko Fujimori",
+  "area": "Fenómeno El Niño",
+  "cites": [
+    "2.2.4"
+  ],
+  "source": "https://busquedas.elperuano.pe/dispositivo/NL/2583679-1",
+  "icon": "leaf",
+  "title": "Apoyo a productoras rurales e indígenas",
+  "question": "¿Una asociación puede pedir ayuda para recuperar su producción?",
+  "rule": "El Ministerio de Desarrollo Agrario y Riego puede subvencionar emprendimientos de organizaciones de productoras rurales e indígenas ante El Niño y otros eventos naturales. La ayuda puede cubrir equipos, insumos o asistencia técnica.",
+  "sample": "Una asociación de productoras perdió su equipo de procesamiento por inundaciones. Podría solicitar apoyo para reemplazarlo y acreditar el daño, incluso si antes recibió ayuda estatal para ese equipo.",
+  "caveat": "El otorgamiento depende del presupuesto y de los criterios de selección. Se debe acreditar la pérdida conforme al reglamento y no puede pagarse dos veces la misma pérdida.",
+  "people": "Organizaciones de mujeres dedicadas a la producción agraria.",
+  "article": "Art. 3, numerales 3.3 a 3.5 de la Ley 31168, y disposición final única",
+  "tags": "agricultura mujer mujeres campo subsidio subvención lluvias equipos",
+  "focus": "Subvenciones y barreras para mujeres rurales",
+  "articles": "2.2, 2.19 y 88",
+  "basis": "Art. 3, apartados 3.3 a 3.5 de la Ley 31168. Ley 32743, numeral 2.2.4.c",
+  "advantage": "Financiar equipos, insumos o asistencia técnica puede ayudar a reactivar la producción de asociaciones afectadas. Haber recibido una ayuda anterior no excluye por sí solo.",
+  "benefits": "Organizaciones de productoras rurales e indígenas y las familias que dependen de su actividad.",
+  "harms": "Mujeres que producen por cuenta propia y asociaciones pequeñas si el costo de acreditar daños o postular supera sus recursos.",
+  "risk": "Focalizar recursos puede corregir brechas. El riesgo está en aplicar criterios opacos, exigir trámites desproporcionados o excluir por idioma. La disponibilidad limitada de fondos exige que se pueda explicar por qué se eligió a una organización y no a otra.",
+  "safeguard": "La norma pide criterios públicos, revisión y pertinencia lingüística. Ofrecer asistencia para postular, publicar puntajes y verificar que una misma pérdida no se financie dos veces.",
+  "metric": "Comparar postulaciones y adjudicaciones por territorio e idioma de atención, junto con las revisiones que corrigieron una exclusión.",
+  "note": "",
+  "sources": [
+    [
+      "Constitución del Perú · Congreso",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/index.html"
+    ],
+    [
+      "Ley 32743 · art. 2",
+      "https://busquedas.elperuano.pe/dispositivo/EX/2567343-1"
+    ],
+    [
+      "TC · Igualdad material",
+      "https://www.tc.gob.pe/jurisprudencia/2023/02695-2021-AA.htm"
+    ]
+  ]
+}

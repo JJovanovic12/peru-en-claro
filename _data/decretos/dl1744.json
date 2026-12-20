@@ -1,0 +1,42 @@
+{
+  "id": 1744,
+  "date": "2026-11-08",
+  "issued": "2026-11-08",
+  "signer": "Keiko Fujimori",
+  "area": "Seguridad ciudadana",
+  "cites": [
+    "2.1.2",
+    "2.1.3",
+    "2.1.8"
+  ],
+  "source": "https://busquedas.elperuano.pe/dispositivo/EX/2572858-2",
+  "icon": "wallet",
+  "title": "Extorsión y billeteras digitales",
+  "question": "¿Qué riesgo hay al prestar una cuenta para recibir dinero?",
+  "rule": "Quien facilita una cuenta bancaria o billetera para cobrar una extorsión puede recibir la misma pena prevista para la extorsión básica si conoce el fin delictivo o debía presumirlo. El decreto también modifica reglas sobre armas, delitos informáticos y localización de dispositivos.",
+  "sample": "A Luis le ofrecen una comisión por recibir en su Yape cobros a transportistas. Los mensajes revelan que son pagos exigidos bajo amenaza. Prestar la cuenta en esas condiciones puede comprometerlo penalmente.",
+  "caveat": "Se debe acreditar el destino del dinero y el conocimiento o las circunstancias por las que debía presumirse el fin delictivo. Una transferencia equivocada, por sí sola, no demuestra participación.",
+  "people": "Usuarios de cuentas y billeteras, comerciantes y víctimas de extorsión.",
+  "article": "Art. 3, que modifica el art. 200.3 del Código Penal. Véanse también los arts. 4 a 8",
+  "tags": "Yape Plin banco cobro cupos celular geolocalización sicariato arma",
+  "focus": "Responsabilidad de quien presta una cuenta",
+  "articles": "2.24.d, 2.24.e y 139.3",
+  "basis": "Art. 3, modificación del art. 200.3 del Código Penal",
+  "advantage": "Perseguir también a quien facilita el cobro podría cortar el flujo de dinero aunque el autor de las amenazas oculte su identidad.",
+  "benefits": "Transportistas, comerciantes y familias extorsionadas, además de los investigadores que siguen la ruta del dinero.",
+  "harms": "Titulares de cuentas suplantados, engañados o usados bajo amenaza si se les atribuye participación únicamente porque recibieron dinero.",
+  "risk": "La frase «debiendo presumirla» requiere hechos concretos que expliquen por qué la persona debía advertir el destino ilícito. Inferir culpabilidad del simple abono invertiría la carga de la prueba y debilitaría la presunción de inocencia.",
+  "safeguard": "Distinguir el control real de la cuenta de la mera titularidad. Examinar mensajes, comisiones, operaciones y explicaciones alternativas, incluida la coacción.",
+  "metric": "Medir cuántas imputaciones incluyen evidencia adicional al depósito y cuántas se descartan por suplantación.",
+  "note": "",
+  "sources": [
+    [
+      "Constitución del Perú · Congreso",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/index.html"
+    ],
+    [
+      "Ley 32743 · art. 2",
+      "https://busquedas.elperuano.pe/dispositivo/EX/2567343-1"
+    ]
+  ]
+}

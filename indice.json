@@ -1,0 +1,6 @@
+---
+layout: null
+---
+[
+{% for par in site.data.decretos %}  {"id":{{ par[1].id | jsonify }},"date":{{ par[1].date | jsonify }},"source":{{ par[1].source | jsonify }}}{% unless forloop.last %},{% endunless %}
+{% endfor %}]

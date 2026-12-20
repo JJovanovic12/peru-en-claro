@@ -1,0 +1,45 @@
+{
+  "id": 1761,
+  "date": "2026-12-19",
+  "issued": "2026-12-18",
+  "signer": "Keiko Fujimori",
+  "area": "Seguridad ciudadana",
+  "cites": [
+    "2.1.4",
+    "2.1.8"
+  ],
+  "source": "https://busquedas.elperuano.pe/dispositivo/NL/2585391-1",
+  "icon": "shield",
+  "title": "Reglas en los penales y apoyo al salir",
+  "question": "¿Qué debe hacer el penal antes de que alguien recupere su libertad?",
+  "rule": "Al menos seis meses antes de la salida prevista, el equipo del penal debe evaluar la situación familiar, laboral y social de la persona. El decreto también regula visitas, teléfonos, clasificación y vigilancia temporal tras determinadas condenas.",
+  "sample": "Si a un interno le quedan seis meses y se detecta que carece de apoyo familiar, el equipo debe atender esa necesidad y, si corresponde, comunicarla a la junta que brinda asistencia después de la salida.",
+  "caveat": "La evaluación no adelanta la libertad. La vigilancia posterior se refiere a condenas cumplidas por delitos violentos y de alta lesividad. Parte de las reglas de clasificación y tratamiento depende del reglamento.",
+  "people": "Personas privadas de libertad, visitantes, familias y personal del penal.",
+  "article": "Arts. 3 y 5, arts. 63-E y 125-A del Código de Ejecución Penal, y disposiciones finales primera a tercera",
+  "tags": "cárcel liberación presos INPE visitas reinserción vigilancia tratamiento prisión",
+  "focus": "Vigilancia después de cumplir una condena",
+  "articles": "2.6, 2.11, 104 y 139.22",
+  "basis": "Art. 5, arts. 63-E y 125-A del Código de Ejecución Penal. Contrastar con la Ley 32743, numerales 2.1.4, 2.1.7 y 2.1.8",
+  "advantage": "Preparar la salida con seis meses de anticipación como mínimo puede revelar necesidades de vivienda, salud o trabajo y facilitar el apoyo oportuno.",
+  "benefits": "Egresados que necesitan acompañamiento, familias que los reciben y comunidades que buscan prevenir la reincidencia.",
+  "harms": "Personas que ya cumplieron una condena si el seguimiento se extiende sin límite claro, afecta su privacidad o les impide trabajar.",
+  "risk": "La ley delegante especifica sicariato, extorsión y ciertos casos de organizaciones criminales en el numeral 2.1.7. El nuevo artículo 125-A habla de delitos violentos y de alta lesividad. Aplicarlo fuera de lo delegado podría exceder el artículo 104. Además, se requiere distinguir el acompañamiento de una restricción adicional de libertad.",
+  "safeguard": "El preámbulo invoca los numerales 2.1.4 y 2.1.8. Para cada intervención conviene justificar la cobertura legal, el delito, la duración, los datos que se recogen, la revisión y la fecha de término. No toda persona que egresa está sujeta a vigilancia.",
+  "metric": "Comprobar cuántas medidas identifican el sustento, vencen a tiempo y admiten revisión, y cuántos egresados acceden a asistencia efectiva.",
+  "note": "",
+  "sources": [
+    [
+      "Constitución del Perú · Congreso",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/index.html"
+    ],
+    [
+      "Ley 32743 · art. 2",
+      "https://busquedas.elperuano.pe/dispositivo/EX/2567343-1"
+    ],
+    [
+      "TC · Límites de la delegación, fundamentos 13 y 14",
+      "https://www.tc.gob.pe/jurisprudencia/2021/00001-2020-AI.htm"
+    ]
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 1749,
+  "date": "2026-12-06",
+  "issued": "2026-12-05",
+  "signer": "Keiko Fujimori",
+  "area": "Seguridad ciudadana",
+  "cites": [
+    "2.1.1"
+  ],
+  "source": "https://busquedas.elperuano.pe/dispositivo/NL/2582038-1",
+  "icon": "passport",
+  "title": "Control migratorio y cruce de datos",
+  "question": "¿Qué información puede verificar Migraciones?",
+  "rule": "Migraciones contará con una red de entidades para analizar riesgos y contrastar información. Puede verificar datos en tiempo real cuando existan condiciones técnicas y acuerdos que lo permitan.",
+  "sample": "Si hay dudas sobre la vigencia de un documento de residencia, una autoridad habilitada podría verificar ese dato con la entidad que lo administra.",
+  "caveat": "El intercambio debe respetar la protección de datos y la confidencialidad. El envío de datos a otro país requiere instrumentos habilitantes. La implementación tecnológica es progresiva.",
+  "people": "Viajeros, residentes extranjeros y entidades de control.",
+  "article": "Arts. 3 y 4, quinta disposición final y disposición transitoria única",
+  "tags": "migraciones extranjeros migrantes frontera documentos pasaporte residencia RARM",
+  "focus": "Alertas migratorias y falsos positivos",
+  "articles": "2.2, 2.6, 2.11 y 139.3",
+  "basis": "Arts. 3 y 4, quinta disposición final y disposición transitoria única",
+  "advantage": "Una comprobación rápida entre entidades podría permitir detectar documentos adulterados y también aclarar inconsistencias antes de rechazar un trámite válido.",
+  "benefits": "Viajeros con documentos legítimos y funcionarios que necesitan confirmar identidades o permisos de residencia.",
+  "harms": "Viajeros con nombres parecidos, migrantes con registros desactualizados y familias afectadas por demoras en frontera.",
+  "risk": "Si una coincidencia informática se convierte por sí sola en una restricción de tránsito, pueden surgir decisiones discriminatorias. El intercambio internacional plantea además quién corrige un dato erróneo una vez que se ha propagado.",
+  "safeguard": "Verificar manualmente las coincidencias dudosas, precisar la base legal de cada decisión y registrar a qué entidades corresponde comunicar una rectificación. La norma exige protección y confidencialidad de los datos.",
+  "metric": "Comparar alertas descartadas, duración de las demoras y tiempos de rectificación por puesto de control.",
+  "note": "",
+  "sources": [
+    [
+      "Constitución del Perú · Congreso",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/index.html"
+    ],
+    [
+      "Ley 32743 · art. 2",
+      "https://busquedas.elperuano.pe/dispositivo/EX/2567343-1"
+    ],
+    [
+      "TC · Control sobre los datos personales",
+      "https://tc.gob.pe/jurisprudencia/2009/02631-2009-HD.pdf"
+    ],
+    [
+      "TC · Igualdad material",
+      "https://www.tc.gob.pe/jurisprudencia/2023/02695-2021-AA.htm"
+    ]
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 1756,
+  "date": "2026-12-15",
+  "issued": "2026-12-14",
+  "signer": "Keiko Fujimori",
+  "area": "Seguridad ciudadana",
+  "cites": [
+    "2.1.6",
+    "2.1.8"
+  ],
+  "source": "https://busquedas.elperuano.pe/dispositivo/NL/2583679-2",
+  "icon": "scale",
+  "title": "Internación y seguimiento de adolescentes",
+  "question": "¿Qué cambia para un adolescente sentenciado por sicariato?",
+  "rule": "Para el sicariato se establecen rangos de internación juvenil de 8 a 10 años entre los 14 y menos de 16 años, y de 10 a 12 años entre los 16 y menos de 18. Se crea un programa de intervención reforzada y otro de apoyo al egreso.",
+  "sample": "Si una persona tenía 17 años cuando cometió sicariato, el rango previsto es de 10 a 12 años de internación. Al cumplir 18, un juez evalúa su posible traslado al programa reforzado con un informe técnico.",
+  "caveat": "Se trata de una medida del sistema juvenil. El traslado requiere decisión judicial y la regla se activa por distrito cuando se publica el inicio de funcionamiento del programa correspondiente.",
+  "people": "Adolescentes sujetos a medidas de internación, familias y centros juveniles.",
+  "article": "Arts. 3 y 4, arts. 163.4, 175-A y 181-A del Código de Responsabilidad Penal de Adolescentes, y quinta disposición final",
+  "tags": "menores edad sicariato justicia juvenil centros juveniles sanción penal",
+  "focus": "Internación juvenil y posibilidad de reinserción",
+  "articles": "4, 139.3 y 139.22",
+  "basis": "Arts. 3 y 4, arts. 163.4, 163-A, 175-A y 181-A del Código de Responsabilidad Penal de Adolescentes",
+  "advantage": "El seguimiento al egreso podría sostener la matrícula escolar, la capacitación y el apoyo familiar. El informe técnico y la intervención del juez permiten evaluar cada traslado.",
+  "benefits": "Adolescentes que necesitan protección frente al reclutamiento, sus familias y víctimas que esperan una respuesta judicial individualizada.",
+  "harms": "Jóvenes captados bajo coacción y sus familias si una internación larga o un traslado lejano corta la educación y las visitas.",
+  "risk": "En el caso de un adolescente de 17 años sentenciado por sicariato, el rango de 10 a 12 años obliga a examinar si existe margen suficiente para aplicar la privación de libertad como último recurso y por el menor tiempo adecuado. El Tribunal Constitucional trató ese estándar en un caso sobre otra ley, la 32330.",
+  "safeguard": "Examinar la atenuación prevista cuando hubo sometimiento o vulnerabilidad acreditados. Exigir motivación judicial del traslado y acceso a apelación. Cumplir 18 años no basta para decidirlo automáticamente.",
+  "metric": "Revisar cuántos traslados se motivan individualmente y cuántos egresados continúan estudios o formación laboral.",
+  "note": "",
+  "sources": [
+    [
+      "Constitución del Perú · Congreso",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/index.html"
+    ],
+    [
+      "Ley 32743 · art. 2",
+      "https://busquedas.elperuano.pe/dispositivo/EX/2567343-1"
+    ],
+    [
+      "TC · Justicia juvenil y Ley 32330, fundamentos 101 y 102",
+      "https://www.tc.gob.pe/jurisprudencia/2026/00023-2025-AI.html"
+    ]
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": 1743,
+  "date": "2026-11-08",
+  "issued": "2026-11-08",
+  "signer": "Keiko Fujimori",
+  "area": "Seguridad ciudadana",
+  "cites": [
+    "2.1.11"
+  ],
+  "source": "https://busquedas.elperuano.pe/dispositivo/EX/2572858-1",
+  "icon": "scale",
+  "title": "Legítima defensa",
+  "question": "¿Qué pasa si alguien se defiende de un asalto?",
+  "rule": "Ante una agresión real, actual e ilegítima, se presume que la persona usó un medio racional para defenderse. Si la Fiscalía cuestiona ese punto, le corresponde demostrar lo contrario.",
+  "sample": "Una comerciante empuja a quien la está agrediendo y el atacante se lesiona. Al evaluar la reacción se debe considerar el peligro que ella percibía en ese momento y los medios que tenía a su alcance.",
+  "caveat": "Deben cumplirse todos los requisitos de la legítima defensa. La presunción puede desvirtuarse y el juez debe fundamentarlo especialmente. Perseguir a alguien para vengarse tras el ataque es una situación distinta.",
+  "people": "Personas que se defienden o protegen a terceros, fiscales y jueces.",
+  "article": "Art. 3 y disposición modificatoria única, arts. 20.3 del Código Penal y 334 del Código Procesal Penal",
+  "tags": "asalto robo defensa propia delincuencia",
+  "focus": "Defensa frente a un ataque y deber de investigar",
+  "articles": "2.1, 2.23, 104 y 139.5",
+  "basis": "Art. 3 y disposición modificatoria única. Ley 32743, numeral 2.1.11",
+  "advantage": "Evaluar lo que la persona podía percibir durante el ataque evita exigirle una reacción calculada con información conocida mucho después.",
+  "benefits": "Quien se defiende de una agresión real o protege a otra persona, especialmente si reaccionó en segundos.",
+  "harms": "La persona lesionada y su familia si se archiva el caso sin reconstruir el ataque. También quien se defendió, si el juez ignora las circunstancias concretas.",
+  "risk": "La presunción cubre la racionalidad de la respuesta. Si se extiende a la existencia de la agresión, se debilita la protección de la vida. Además, la delegación menciona expresamente el Código Penal y el decreto también regula el archivo fiscal en el Código Procesal Penal. Conviene examinar si esa regla adicional era indispensable para aplicar lo autorizado.",
+  "safeguard": "Separar la prueba de la agresión, la necesidad del medio y la falta de provocación suficiente. Exigir una explicación reforzada al juez que descarte la presunción.",
+  "metric": "Revisar en una muestra de archivos fiscales si se evaluaron los tres requisitos y la evidencia disponible.",
+  "note": "",
+  "sources": [
+    [
+      "Constitución del Perú · Congreso",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/index.html"
+    ],
+    [
+      "Ley 32743 · art. 2",
+      "https://busquedas.elperuano.pe/dispositivo/EX/2567343-1"
+    ],
+    [
+      "TC · Límites de la delegación, fundamentos 13 y 14",
+      "https://www.tc.gob.pe/jurisprudencia/2021/00001-2020-AI.htm"
+    ]
+  ]
+}

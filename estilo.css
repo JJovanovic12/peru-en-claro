@@ -32,7 +32,7 @@ nav a[aria-current],nav a:hover{color:var(--red);border-color:var(--red)}
 h1{font:700 clamp(2.55rem,4.35vw,4rem)/1.12 var(--serif);margin:11px 0 12px;letter-spacing:-.05em}
 em{font-style:normal;color:var(--red)}
 .copy p{max-width:min(91%,555px);font-size:1.11rem;line-height:1.55;color:var(--body)}
-.sign{gap:11px;font-size:.91rem;margin-top:21px;color:var(--muted)}
+.sign{flex-wrap:wrap;gap:11px;font-size:.91rem;margin-top:21px;color:var(--muted)}
 .sign b{margin-left:-4px;font-weight:500}
 .sign button{font-weight:600;display:flex;gap:7px;align-items:center;color:var(--ink);border-radius:5px}
 .sign button:hover,.sign button.on{color:var(--red);text-decoration:underline}
@@ -118,7 +118,7 @@ button:disabled{opacity:.4;cursor:default}
 .milestones b{display:block;color:var(--red);margin-bottom:5px}
 .legend{margin:19px 0 8px;gap:24px;font-size:.9rem;font-weight:600}
 .legend span:before{content:"";display:inline-block;width:11px;height:11px;border-radius:3px;background:currentColor;margin-right:7px}
-#bars{display:grid;grid-template-columns:repeat(9,1fr);gap:7px}
+#bars{display:grid;grid-template-columns:repeat(auto-fit,minmax(76px,1fr));gap:7px}
 .day{height:230px;display:flex;justify-content:end;align-items:center;flex-direction:column;gap:5px;padding:11px 2px;border-radius:8px;background:linear-gradient(0deg,#f6f8fb,white);font-size:.9rem}
 .day:is(:hover,[aria-pressed=true]){background:#eef2f8;box-shadow:inset 0 -3px var(--red)}
 .day small{font-size:.9rem;font-weight:600}
@@ -219,3 +219,7 @@ dialog .top{padding-right:34px}
 @media(max-width:970px){.sides{grid-template-columns:1fr}.sides section+section{border:0;border-top:1px solid var(--line)}.switch{margin:3px 0 0}.brand{font-size:1.38rem}nav{gap:12px;font-size:.87rem}.bar{gap:9px}}
 @media(max-width:760px){nav{height:auto;display:flex;gap:0 18px;flex-wrap:wrap;justify-content:flex-start;overflow:visible;font-size:.92rem}nav a{height:38px}.bar{gap:3px}.switch{margin-left:0}.sub{flex-wrap:wrap}.critical p{line-height:1.52}#critIntro h2{font-size:1.56rem}#critIntro p{font-size:.94rem}}
 @media(max-width:515px){nav{display:grid;grid-template-columns:repeat(3,auto);column-gap:13px;justify-content:space-between}nav a{justify-content:center}nav a:nth-child(4){grid-column:1/3;justify-self:start}nav a:nth-child(5){grid-column:3;justify-self:center}.switch{justify-content:center;width:100%}.sides section{padding:14px}#critIntro{margin-bottom:14px}.lead img{width:66%}}
+
+#problema{padding:12px 16px;color:#802236;background:#fff2f2;border-radius:8px}
+@media(min-width:761px){.stack span{min-height:18px}}
+@media(max-width:760px){.stack span{min-width:18px}}

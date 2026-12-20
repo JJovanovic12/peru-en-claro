@@ -1,0 +1,44 @@
+{
+  "id": 1754,
+  "date": "2026-12-11",
+  "issued": "2026-12-10",
+  "signer": "Keiko Fujimori",
+  "area": "Fenómeno El Niño",
+  "cites": [
+    "2.2.6"
+  ],
+  "source": "https://busquedas.elperuano.pe/dispositivo/NL/2582749-1",
+  "icon": "bridge",
+  "title": "Obras en concesión ante emergencias",
+  "question": "¿Cómo se puede recuperar una vía que quedó interrumpida?",
+  "rule": "En ciertos proyectos de asociación público-privada, ante una emergencia sectorial declarada, las partes pueden acordar intervenciones mediante un acta, sin modificar el contrato. También se adelantan gestiones de terrenos y redes para obras.",
+  "sample": "Un huaico corta una carretera concesionada. Si la única forma de recuperar el tránsito temporalmente es un desvío fuera de la concesión, las partes podrían acordarlo con respaldo presupuestal.",
+  "caveat": "La emergencia debe cumplir los requisitos legales y la atención debe exceder las obligaciones del privado o no serle atribuible. La regla de emergencia rige desde el 12 de diciembre. El resto depende de la modificación reglamentaria.",
+  "people": "Usuarios de carreteras y servicios, entidades públicas y concesionarios.",
+  "article": "Art. 2, arts. 34.3 y 59.11.2 de la Ley 32441, y primera disposición final",
+  "tags": "carretera puentes pavimentos obras ingeniería APP vías concesiones derrumbe",
+  "focus": "Obras urgentes y permisos automáticos",
+  "articles": "2.22, 76, 82 y 104",
+  "basis": "Art. 2, arts. 59.11.2 y 34.3 de la Ley 32441. Ley 32743, numeral 2.2.6",
+  "advantage": "Una intervención acordada por acta, incluso fuera de la concesión cuando sea la única alternativa temporal, puede restablecer antes el acceso a hospitales, mercados y escuelas.",
+  "benefits": "Usuarios de un servicio interrumpido y la entidad que necesita recuperar una vía sin una modificación contractual extensa.",
+  "harms": "Comunidades junto al desvío y contribuyentes si se cargan al Estado costos que ya correspondían al concesionario.",
+  "risk": "El supuesto de emergencia da por aprobados automáticamente permisos y autorizaciones. Extender esa excepción a obras permanentes o sin evaluar el riesgo ambiental podría desbordar la delegación y debilitar el control del gasto.",
+  "safeguard": "Verificar la declaración sectorial, el alcance de las obligaciones originales, la alternativa elegida y el presupuesto. La entidad conserva la responsabilidad de aprobar estudios o dar conformidad a la intervención.",
+  "metric": "Publicar tiempo de recuperación del servicio, costo final frente al previsto y observaciones ambientales atendidas.",
+  "note": "",
+  "sources": [
+    [
+      "Constitución del Perú · Congreso",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/index.html"
+    ],
+    [
+      "Ley 32743 · art. 2",
+      "https://busquedas.elperuano.pe/dispositivo/EX/2567343-1"
+    ],
+    [
+      "TC · Límites de la delegación, fundamentos 13 y 14",
+      "https://www.tc.gob.pe/jurisprudencia/2021/00001-2020-AI.htm"
+    ]
+  ]
+}

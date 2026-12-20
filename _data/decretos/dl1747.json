@@ -1,0 +1,44 @@
+{
+  "id": 1747,
+  "date": "2026-11-21",
+  "issued": "2026-11-20",
+  "signer": "Luis Galarreta",
+  "area": "Seguridad ciudadana",
+  "cites": [
+    "2.1.4"
+  ],
+  "source": "https://busquedas.elperuano.pe/dispositivo/NL/2577206-3",
+  "icon": "building",
+  "title": "Organización y registros del INPE",
+  "question": "¿Qué cambia al registrar visitas y traslados?",
+  "rule": "El decreto reorganiza el Instituto Nacional Penitenciario y le encarga digitalizar progresivamente los registros de visitas, ingresos, salidas y traslados. También precisa cómo se dirige y supervisa la institución.",
+  "sample": "Cuando se traslada a un interno, los establecimientos podrían contrastar sus registros electrónicos para comprobar cuándo salió de uno y cuándo llegó al otro.",
+  "caveat": "La digitalización se hará por etapas. Los capítulos I a V del título III entran en vigor cuando se apruebe el Reglamento de Organización y Funciones del INPE.",
+  "people": "Familiares, personal penitenciario y personas privadas de libertad.",
+  "article": "Arts. 7 a 9 y disposiciones finales primera y cuarta",
+  "tags": "visitas cárceles presos digitalización sunir",
+  "focus": "Trazabilidad de visitas y privacidad",
+  "articles": "2.6, 2.7 y 139.22",
+  "basis": "Arts. 7 a 9 y disposiciones finales primera y cuarta",
+  "advantage": "Unificar los registros de visitas y traslados puede ayudar a detectar ingresos irregulares, localizar a una persona trasladada y reconstruir quién autorizó cada movimiento.",
+  "benefits": "Familias que necesitan ubicar a un interno, personal del INPE y equipos que investigan ingresos irregulares.",
+  "harms": "Visitantes y familiares si se filtran sus vínculos personales o se les impide entrar por un error de registro.",
+  "risk": "Cruzar registros permite reconstruir relaciones familiares y personales. Si los datos se reutilizan para fines ajenos a la seguridad o sin limitar accesos, se compromete la intimidad y puede desalentarse el contacto familiar necesario para la reinserción.",
+  "safeguard": "Definir permisos por función, registrar las consultas y ofrecer una vía rápida de rectificación. Mientras se digitaliza, mantener un procedimiento de contingencia.",
+  "metric": "Revisar cuántas visitas se rechazaron por errores del sistema y cuánto tardó su corrección.",
+  "note": "",
+  "sources": [
+    [
+      "Constitución del Perú · Congreso",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/index.html"
+    ],
+    [
+      "Ley 32743 · art. 2",
+      "https://busquedas.elperuano.pe/dispositivo/EX/2567343-1"
+    ],
+    [
+      "TC · Control sobre los datos personales",
+      "https://tc.gob.pe/jurisprudencia/2009/02631-2009-HD.pdf"
+    ]
+  ]
+}

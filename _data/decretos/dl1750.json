@@ -1,0 +1,44 @@
+{
+  "id": 1750,
+  "date": "2026-12-06",
+  "issued": "2026-12-05",
+  "signer": "Keiko Fujimori",
+  "area": "Fenómeno El Niño",
+  "cites": [
+    "2.2.5"
+  ],
+  "source": "https://busquedas.elperuano.pe/dispositivo/NL/2582038-2",
+  "icon": "leaf",
+  "title": "Padrón de productores agrarios",
+  "question": "¿Qué pasa si un dato equivocado me deja fuera de un servicio?",
+  "rule": "Las entidades del sector agrario deben usar el padrón de productores para identificar posibles beneficiarios de servicios individuales. Si sus datos motivan una restricción, deben explicarla y comunicarla.",
+  "sample": "Ana cultiva en una zona afectada por lluvias, pero el padrón todavía indica su parcela anterior. Si por ello le restringen la asistencia técnica, puede pedir que una persona revise la decisión.",
+  "caveat": "Estar inscrito no garantiza recibir un bono o crédito. Los requisitos específicos de cada programa se mantienen.",
+  "people": "Agricultores y organizaciones que solicitan servicios públicos agrarios.",
+  "article": "Arts. 4.1 a 4.4, 5 y 7",
+  "tags": "agricultura padrón PPA ayuda subvención productor chacra",
+  "focus": "Una lista puede dejar fuera a quien más necesita ayuda",
+  "articles": "2.2, 2.6 y 88",
+  "basis": "Arts. 4 a 7. Ley 32743, numeral 2.2.5.b",
+  "advantage": "Un padrón actualizado facilita localizar a productores afectados y dirigir asistencia técnica al lugar correcto sin pedir la misma información varias veces.",
+  "benefits": "Productores bien registrados, organizaciones agrarias y oficinas que distribuyen recursos limitados.",
+  "harms": "Productores que cambiaron de parcela, comunidades sin conectividad y quienes tienen datos incompletos o mal ubicados.",
+  "risk": "Usar un dato desactualizado como filtro definitivo puede producir exclusión desigual. Utilizar información individual para fines ajenos a los previstos afectaría la protección de los datos del productor.",
+  "safeguard": "El decreto reconoce explicación y revisión humana de las restricciones. Conviene habilitar atención presencial, corregir a tiempo para la campaña y anonimizar la información que no requiera identificación.",
+  "metric": "Medir solicitudes de revisión aceptadas y cuántas se resolvieron antes de vencer el plazo para recibir el servicio.",
+  "note": "",
+  "sources": [
+    [
+      "Constitución del Perú · Congreso",
+      "https://www3.congreso.gob.pe/Docs/constitucion/constitucion/index.html"
+    ],
+    [
+      "Ley 32743 · art. 2",
+      "https://busquedas.elperuano.pe/dispositivo/EX/2567343-1"
+    ],
+    [
+      "TC · Control sobre los datos personales",
+      "https://tc.gob.pe/jurisprudencia/2009/02631-2009-HD.pdf"
+    ]
+  ]
+}
