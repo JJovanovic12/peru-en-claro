@@ -11,13 +11,21 @@
 <script src="catalogo.js?v=2" defer></script>
 <script src="datos.js?v=2" defer></script>
 <script src="app.js?v=2" defer></script>
+<style>
+nav a.education{color:var(--aqua)}
+@media(min-width:761px){header nav{gap:clamp(10px,calc(6vw - 42px),35px);white-space:nowrap}}
+@media(min-width:761px) and (max-width:1050px){header .download span+span{display:none}}
+@media(min-width:761px) and (max-width:860px){header .brand{font-size:1.18rem;gap:7px}header nav{font-size:.81rem}header .download{padding:9px}}
+@media(max-width:515px){header nav{column-gap:6px}header nav a:nth-child(4),header nav a:nth-child(5){grid-column:auto;justify-self:stretch}}
+@media(max-width:360px){header nav{font-size:.78rem}}
+</style>
 </head>
 <body>
 <a href="#contenido" class="skip">Ir al contenido</a>
 <header><div class="wrap bar">
 <a class="brand" href="#decretos"><i class="flag" aria-hidden="true"></i>Perú en claro</a>
 <nav aria-label="Secciones">
-<a href="#decretos">Decretos</a><a href="#analisis">Análisis crítico</a><a href="#cronologia">Cronología</a><a href="#casos">Casos prácticos</a><a href="#fuentes">Fuentes</a>
+<a href="#decretos">Decretos</a><a href="#analisis">Análisis crítico</a><a href="#cronologia">Cronología</a><a href="#casos">Casos prácticos</a><a href="#fuentes">Fuentes</a><a class="education" href="minedu/guia-2027/" title="Guía del año escolar 2027">Educación</a>
 </nav>
 <a class="download" href="decretos-32743.csv" download aria-label="Descargar los decretos en CSV"><span data-icon="download"></span><span>Descargar CSV</span></a>
 </div></header>
